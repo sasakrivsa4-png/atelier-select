@@ -1,0 +1,5 @@
+import { createShopStore } from "/js/wix/shop-store.js";
+const root=document.getElementById("catalog");const store=createShopStore();
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+function render(s){if(s.error){root.textContent="Не вдалося завантажити каталог. Спробуйте пізніше.";return}if(!s.products){root.textContent="Завантажуємо каталог…";return}if(!s.products.length){root.innerHTML='<p class="muted">Каталог скоро поповниться. Завітайте трохи згодом.</p>';return}root.innerHTML=s.products.map(p=>'<a class="product" href="/product.html?slug='+encodeURIComponent(p.slug)+'"><div class="ph">'+(p.imageUrl?'<img style="width:100%;height:220px;object-fit:cover" src="'+esc(p.imageUrl)+'" alt="'+esc(p.name)+'">':'')+'</div><h3>'+esc(p.name)+'</h3><p>'+esc(p.price||"")+'</p></a>').join("")}
+store.subscribe(render);store.start();
