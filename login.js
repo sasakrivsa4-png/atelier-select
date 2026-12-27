@@ -1,0 +1,5 @@
+import { login, register, subscribeMember, getMemberState } from "/js/wix/member-store.js";
+const status=document.getElementById("status");
+document.getElementById("login").addEventListener("submit",async e=>{e.preventDefault();const f=e.currentTarget;try{const r=await login(f.email.value.trim(),f.password.value);status.textContent=r.state==="SUCCESS"?"Вхід виконано":r.error||"Перевірте дані";if(r.state==="SUCCESS")location.href="/account.html"}catch(x){status.textContent=x.message}});
+document.getElementById("register").addEventListener("submit",async e=>{e.preventDefault();const f=e.currentTarget;try{const r=await register(f.email.value.trim(),f.password.value,{firstName:f.first.value,lastName:f.last.value});status.textContent=r.state==="EMAIL_VERIFICATION_REQUIRED"?"Перевірте пошту для підтвердження":r.state==="SUCCESS"?"Акаунт створено":r.error||"Не вдалося зареєструватися";if(r.state==="SUCCESS")location.href="/account.html"}catch(x){status.textContent=x.message}});
+subscribeMember(s=>{if(s.loggedIn)status.textContent="Ви вже увійшли в акаунт."});
