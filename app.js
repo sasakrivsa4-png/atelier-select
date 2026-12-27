@@ -68,7 +68,7 @@
   document.querySelector('.search-form')?.addEventListener('submit', event => {
     event.preventDefault();
     const query = event.currentTarget.querySelector('input').value.trim();
-    if (query) showToast('Пошук «' + query + '» потребує підключення каталогу.');
+    if (query) window.location.href = 'catalog.html?q=' + encodeURIComponent(query);
   });
   document.querySelectorAll('a[href="#new-drop"]').forEach(link => {
     link.addEventListener('click', () => {
