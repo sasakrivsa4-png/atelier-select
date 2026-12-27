@@ -1,50 +1,58 @@
 <!doctype html>
 <html lang="uk">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#f5f2ec">
-<meta name="description" content="Каталог ATELIER SELECT — редакційна добірка жіночого, чоловічого та дитячого одягу з переходом до актуального асортименту MD Fashion.">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Каталог — ATELIER SELECT</title>
+<meta name="description" content="Редакційна навігація ATELIER SELECT до актуальних колекцій MD Fashion: жіночий, чоловічий та дитячий асортимент.">
+<meta name="theme-color" content="#f5f4ef">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="catalog.css"><script src="catalog.js" defer></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css"><link rel="stylesheet" href="/catalog.css">
+<script defer src="/catalog.js"></script>
 </head>
-<body class="catalog-page">
-<div class="announcement"><span>SELECTED FOR YOUR EVERYDAY</span><span class="announcement__dot">✳</span><span>CURATED IN UKRAINE</span></div>
-<header class="site-header" id="top">
-<button class="icon-button menu-toggle" aria-label="Відкрити меню" aria-expanded="false"><span></span><span></span></button>
-<nav class="desktop-nav" aria-label="Головна навігація"><a href="index.html#new-drop">Новинки</a><a href="catalog.html">Каталог</a><a href="index.html#about">Про нас</a></nav>
-<a class="wordmark" href="index.html" aria-label="ATELIER SELECT — на головну">ATELIER<span>SELECT</span></a>
-<div class="header-actions"><a class="bag-link" href="https://md-fashion.ua/store" target="_blank" rel="noopener">MD FASHION ↗</a></div>
+<body class="mdc-page">
+<div class="mdc-topline"><span>ATELIER SELECT</span><i>✳</i> CURATED WITH INTENTION</div>
+<header class="mdc-header">
+<a class="mdc-logo" href="/" aria-label="ATELIER SELECT — головна">ATELIER<span>SELECT</span></a>
+<nav class="mdc-nav" aria-label="Основна навігація">
+<a href="/">Головна</a><a href="/catalog.html" aria-current="page">Каталог</a><a href="/game.html">Catch the Drop</a><a href="/raffles.html">Розіграші</a>
+</nav>
+<a class="mdc-source-link" href="https://md-fashion.ua/store" target="_blank" rel="noopener">MD FASHION <span>↗</span></a>
+<button class="mdc-menu" type="button" aria-label="Відкрити меню" aria-expanded="false"><span></span><span></span></button>
 </header>
 <main>
-<section class="catalog-hero">
-<div class="catalog-hero__copy"><p class="eyebrow">THE SELECT EDIT / 2026</p><h1>Find your<br><em>everyday.</em></h1><p>Речі для твого ритму. Вибирай напрям, досліджуй колекції та знаходь власні поєднання.</p><a class="button button--dark" href="#departments"><span>Дослідити каталог</span><span class="button-arrow">↗</span></a></div>
-<div class="catalog-hero__image" role="img" aria-label="Fashion editorial"></div>
-<div class="catalog-hero__index">ATELIER SELECT — CURATED WITH INTENTION</div>
+<section class="mdc-hero">
+<div class="mdc-hero-copy"><p class="mdc-eyebrow">THE SELECT DIRECTORY / 01</p><h1>Обирай<br><em>свій напрям.</em></h1><p>Редакційна навігація по світу брендів, силуетів і речей на кожен день.</p><a class="mdc-button" href="#departments">ДО КАТЕГОРІЙ <span>↘</span></a></div>
+<div class="mdc-hero-art" aria-hidden="true"><div class="mdc-art-ring"></div><div class="mdc-art-word">SELECT<br><i>YOUR</i><br>FORM</div><span class="mdc-art-index">A / S — 026</span></div>
+<div class="mdc-hero-foot">CURRENT ASSORTMENT &amp; PRICES — MD FASHION</div>
 </section>
-<section class="catalog-intro section-pad" id="departments">
-<div class="section-heading"><div><p class="eyebrow">SHOP BY DEPARTMENT</p><h2>Choose your <em>side.</em></h2></div><p class="section-note">Актуальний асортимент — на MD Fashion.</p></div>
-<div class="department-tabs" role="group" aria-label="Вибір категорії"><button class="department-tab is-active" data-filter="all" aria-pressed="true">Усе</button><button class="department-tab" data-filter="women" aria-pressed="false">Жінкам</button><button class="department-tab" data-filter="men" aria-pressed="false">Чоловікам</button><button class="department-tab" data-filter="kids" aria-pressed="false">Дітям</button></div>
-<div class="catalog-search"><label for="catalog-search">Знайди свій напрям</label><div class="catalog-search__field"><input id="catalog-search" type="search" placeholder="Наприклад, взуття, одяг, аксесуари…" autocomplete="off"><span>⌕</span></div><p class="catalog-search__status" aria-live="polite">Обери категорію або скористайся пошуком.</p></div>
-<div class="department-grid">
-<a class="department-card department-card--women" data-audience="women" data-terms="жінки жіночий одяг одяг women clothing" href="https://md-fashion.ua/store/women/odyah" target="_blank" rel="noopener"><img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1200&q=85" alt="Жіночий fashion образ" loading="lazy"><span class="department-card__number">01 / WOMEN</span><span class="department-card__title">For her<em>wardrobe.</em></span><span class="department-card__link">ДО КОЛЕКЦІЇ ↗</span></a>
-<a class="department-card department-card--men" data-audience="men" data-terms="чоловіки чоловічий одяг men clothing" href="https://md-fashion.ua/store/man/odyah" target="_blank" rel="noopener"><img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=1200&q=85" alt="Сучасний чоловічий fashion образ" loading="lazy"><span class="department-card__number">02 / MEN</span><span class="department-card__title">For him<em>in motion.</em></span><span class="department-card__link">ДО КОЛЕКЦІЇ ↗</span></a>
-<a class="department-card department-card--kids" data-audience="kids" data-terms="діти дитячий одяг kids children" href="https://md-fashion.ua/store/children" target="_blank" rel="noopener"><img src="https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?auto=format&fit=crop&w=1200&q=85" alt="Дитячий повсякденний одяг" loading="lazy"><span class="department-card__number">03 / KIDS</span><span class="department-card__title">Little<em>characters.</em></span><span class="department-card__link">ДО КОЛЕКЦІЇ ↗</span></a>
+<section class="mdc-section" id="departments">
+<div class="mdc-section-head"><div><p class="mdc-eyebrow">SHOP BY DEPARTMENT</p><h2>Знайди свою<br><em>добірку.</em></h2></div><p>Обери аудиторію — і перейди до актуального асортименту продавця.</p></div>
+<div class="mdc-tabs" role="group" aria-label="Фільтр аудиторії">
+<button class="is-active" type="button" data-audience="all" aria-pressed="true">Усі</button><button type="button" data-audience="women" aria-pressed="false">Жінкам</button><button type="button" data-audience="men" aria-pressed="false">Чоловікам</button><button type="button" data-audience="kids" aria-pressed="false">Дітям</button>
+</div>
+<label class="mdc-search-label" for="mdc-search">Пошук напряму</label>
+<div class="mdc-search"><input id="mdc-search" type="search" placeholder="Спробуй: жіночий одяг, чоловікам, діти…" autocomplete="off"><span>⌕</span></div>
+<p class="mdc-results" aria-live="polite">Обери напрям або введи пошуковий запит.</p>
+<div class="mdc-departments">
+<a class="mdc-department mdc-women" data-audience="women" data-search="жінки жінкам жіночий жіноча одяг взуття аксесуари women" href="https://md-fashion.ua/store/women" target="_blank" rel="noopener"><span class="mdc-dept-no">01 / WOMEN</span><span class="mdc-dept-title">Her<br><em>own rules.</em></span><span class="mdc-dept-link">ДО КОЛЕКЦІЇ ↗</span><span class="mdc-dept-mark">W</span></a>
+<a class="mdc-department mdc-men" data-audience="men" data-search="чоловіки чоловікам чоловічий одяг взуття аксесуари men" href="https://md-fashion.ua/store/man" target="_blank" rel="noopener"><span class="mdc-dept-no">02 / MEN</span><span class="mdc-dept-title">His<br><em>own pace.</em></span><span class="mdc-dept-link">ДО КОЛЕКЦІЇ ↗</span><span class="mdc-dept-mark">M</span></a>
+<a class="mdc-department mdc-kids" data-audience="kids" data-search="діти дітям дитячий дитяча одяг взуття аксесуари kids children" href="https://md-fashion.ua/store/children" target="_blank" rel="noopener"><span class="mdc-dept-no">03 / KIDS</span><span class="mdc-dept-title">Little<br><em>big moods.</em></span><span class="mdc-dept-link">ДО КОЛЕКЦІЇ ↗</span><span class="mdc-dept-mark">K</span></a>
 </div>
 </section>
-<section class="edit-section section-pad">
-<div class="section-heading"><div><p class="eyebrow">THE ATELIER EDIT</p><h2>Explore by <em>mood.</em></h2></div><p class="section-note">Точний акцент. Правильний настрій.</p></div>
-<div class="edit-grid">
-<a class="edit-card" href="https://md-fashion.ua/store" target="_blank" rel="noopener"><div class="edit-card__image"><img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=900&q=85" alt="Добірка одягу" loading="lazy"></div><span>01 / CLOTHING</span><h3>Одяг <i>↗</i></h3></a>
-<a class="edit-card" href="https://md-fashion.ua/store" target="_blank" rel="noopener"><div class="edit-card__image"><img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&w=900&q=85" alt="Взуття та аксесуари" loading="lazy"></div><span>02 / FOOTWEAR</span><h3>Взуття <i>↗</i></h3></a>
-<a class="edit-card" href="https://md-fashion.ua/store" target="_blank" rel="noopener"><div class="edit-card__image"><img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=900&q=85" alt="Сумки та аксесуари" loading="lazy"></div><span>03 / ACCESSORIES</span><h3>Аксесуари <i>↗</i></h3></a>
-<a class="edit-card" href="https://md-fashion.ua/store" target="_blank" rel="noopener"><div class="edit-card__image"><img src="https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3?auto=format&fit=crop&w=900&q=85" alt="Сучасний денім" loading="lazy"></div><span>04 / DENIM</span><h3>Денім <i>↗</i></h3></a>
+<section class="mdc-edit" id="edit">
+<div class="mdc-section-head"><div><p class="mdc-eyebrow">THE ATELIER EDIT</p><h2>Explore by<br><em>category.</em></h2></div><p>Швидкий шлях до головних розділів MD Fashion.</p></div>
+<div class="mdc-category-list">
+<a href="https://md-fashion.ua/store" target="_blank" rel="noopener"><span>01</span><b>Одяг</b><small>CLOTHING</small><i>↗</i></a>
+<a href="https://md-fashion.ua/store" target="_blank" rel="noopener"><span>02</span><b>Взуття</b><small>FOOTWEAR</small><i>↗</i></a>
+<a href="https://md-fashion.ua/store" target="_blank" rel="noopener"><span>03</span><b>Аксесуари</b><small>ACCESSORIES</small><i>↗</i></a>
+<a href="https://md-fashion.ua/store" target="_blank" rel="noopener"><span>04</span><b>Спорт</b><small>SPORT</small><i>↗</i></a>
+<a href="https://md-fashion.ua/store" target="_blank" rel="noopener"><span>05</span><b>Дім</b><small>LIFESTYLE</small><i>↗</i></a>
+<a href="https://md-fashion.ua/store" target="_blank" rel="noopener"><span>06</span><b>Усі товари</b><small>FULL CATALOG</small><i>↗</i></a>
 </div>
 </section>
-<section class="catalog-source">
-<div><p class="eyebrow">LIVE ASSORTMENT / EXTERNAL PARTNER</p><h2>Always current.<br><em>Always in motion.</em></h2><p>Категорії ведуть до відповідних розділів MD Fashion. Наявність, розміри, ціни та оформлення замовлення перевіряються безпосередньо на сайті продавця.</p><a class="button button--light" href="https://md-fashion.ua/store" target="_blank" rel="noopener"><span>Перейти до MD Fashion</span><span class="button-arrow">↗</span></a></div>
-</section>
+<section class="mdc-brand-band" id="brands"><div><p class="mdc-eyebrow">THE LABEL DIRECTORY</p><h2>More than<br><em>200 brands.</em></h2><p>Від спортивної класики до сучасного premium — відкрий повний список брендів та їхні актуальні колекції.</p><a class="mdc-button mdc-button-light" href="https://md-fashion.ua/store" target="_blank" rel="noopener">ДИВИТИСЬ БРЕНДИ <span>↗</span></a></div><div class="mdc-brand-cloud" aria-label="Приклади брендів"><span>adidas</span><span>Calvin Klein</span><span>GANT</span><span>HUGO</span><span>Levi's</span><span>New Balance</span><span>Nike</span><span>Tommy Hilfiger</span></div></section>
+<section class="mdc-note"><p class="mdc-eyebrow">A NOTE ABOUT THE CATALOG</p><h2>Live selection.<br><em>Clear destination.</em></h2><p>ATELIER SELECT формує власну навігацію та стильову подачу. Товари, фото товарів, ціни, розміри, наявність, доставка й оплата належать MD Fashion та перевіряються на їхньому сайті перед покупкою.</p><a class="mdc-button" href="https://md-fashion.ua/store" target="_blank" rel="noopener">ВІДКРИТИ MD FASHION <span>↗</span></a></section>
 </main>
-<footer class="site-footer"><a class="wordmark wordmark--footer" href="index.html">ATELIER<span>SELECT</span></a><p>CURATED WITH INTENTION.</p><div class="footer-links"><a href="index.html#about">ABOUT</a><a href="catalog.html">CATALOG</a><a href="index.html#newsletter">CONTACT</a></div><span class="copyright">© 2026 ATELIER SELECT</span></footer>
-<div class="mobile-menu" aria-hidden="true"><a href="index.html#new-drop">Новинки <span>↗</span></a><a href="catalog.html">Каталог <span>↗</span></a><a href="index.html#about">Про нас <span>↗</span></a><p>CURATED WITH INTENTION.</p></div>
+<footer class="mdc-footer"><a class="mdc-logo" href="/">ATELIER<span>SELECT</span></a><p>CURATED WITH INTENTION.</p><nav><a href="/">Головна</a><a href="/catalog.html">Каталог</a><a href="/game.html">Гра</a><a href="/raffles.html">Розіграші</a></nav><small>© ATELIER SELECT · 2026</small></footer>
 </body></html>
